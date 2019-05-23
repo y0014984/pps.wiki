@@ -2,9 +2,9 @@
 * CBA_A3
 * INIDBI2
 
-#Required mods clientside
+# Required mods clientside
 * CBA_A3
 
-#Optional mods
+# Optional mods
 * ACE3
 * TFAR
