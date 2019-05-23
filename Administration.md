@@ -8,11 +8,11 @@
 4. Now you can locate the pps.players.ini file in mod folder of inidbi, for example @INIDGBI2\db\pps-players.ini
 5. Open the file with an editor of your choice, locate the entry block for your player, like this one:
 
-[76561197994306240]
-playerName=""y0014984""
-playerUid=""76561197994306240""
-isAdmin="false"
-isAdminLoggedIn="true"
+[76561197994306240]  
+playerName=""y0014984""  
+playerUid=""76561197994306240""  
+isAdmin="false"  
+isAdminLoggedIn="true"  
 
 6. Now change the isAdmin entry to `isAdmin="true"`
 7. The next time you oben the PPS interface you are able to login as admin with button on the left bottom and then to start an event, which allows the recording of statistics.
