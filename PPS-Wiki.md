@@ -1,1 +1,1 @@
-Welcome to the pps wiki!
+Persistent Player Statistics (PPS) is my first mod for ArmA 3. I tried to create a mod which collects player statistics and saves them permanently. The statistics should also be cumulative over several played Events.
