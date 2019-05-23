@@ -1,3 +1,5 @@
+PPS has different requirements, see down below.
+
 ## Required mods serverside
 * CBA_A3
 * INIDBI2
