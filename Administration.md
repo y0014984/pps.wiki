@@ -12,7 +12,7 @@
 playerName=""y0014984""  
 playerUid=""76561197994306240""  
 isAdmin="false"  
-isAdminLoggedIn="true"  
+isAdminLoggedIn="false"  
 
 6. Now change the isAdmin entry to `isAdmin="true"`
 7. The next time you oben the PPS interface you are able to login as admin with button on the left bottom and then to start an event, which allows the recording of statistics.
