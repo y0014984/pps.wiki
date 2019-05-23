@@ -1,0 +1,1 @@
+Events are recorded seperately from the player statistics and contain the players that joined the Event.
