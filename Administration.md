@@ -1,3 +1,7 @@
+# Prepare INIDBI2
+1. The INIDBI2 Mod uses ini files for data storage. These files are located in a folder called **db** in the mod structure. If this folder does not exist, create it. Otherwise the mod isn't able to create the ini-files.
+2. Also use the latest version of INIDBI2. At the moment this is v2.06
+
 # Create Admin
 1. To create an admin for PPS you first must start Arma with CBA/PPS and Arma Server with CBA/PPS/INIDBI2. 
 2. Next you must allow sending data to Server by Opening the addon options in Arma, going to the **PPS Client Einstellungen** and tick **Daten senden erlauben**, see screenshot.
