@@ -9,7 +9,7 @@
 ![PPS Client Settings](https://github.com/y0014984/pps/blob/master/screenshots/pps-screenshot-08.png)
 
 3. Then you have to start a multiplayer game on yout server and connect your client. At this point the client connects to server and the server adds an entry for that player in his db file, called pps-players.ini
-4. Now you can locate the pps.players.ini file in mod folder of inidbi, for example @INIDGBI2\db\pps-players.ini
+4. Now you can locate the pps.players.ini file in mod folder of inidbi, for example @INIDBI2\db\pps-players.ini
 5. Open the file with an editor of your choice, locate the entry block for your player, like this one:
 
 [76561197994306240]  
