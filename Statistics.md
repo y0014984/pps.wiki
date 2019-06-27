@@ -1,131 +1,147 @@
-* Interval, playerName 
-* Interval, playerUid 
-* Interval, countUpdates 
-* Interval, timeInEvent 
-* Event, countProjectilesFired 
-* Event, countGrenadesThrown 
-* Event, countSmokeShellsThrown 
-* Event, countChemlightsThrown 
-* Event, countUnknownThrown 
-* Event, countProjectilesHitEnemy 
-* Event, countProjectilesHitFriendly 
-* Event, countGrenadesHitEnemy 
-* Event, countGrenadesHitFriendly 
-* Event, countProjectilesHitByEnemy 
-* Event, countProjectilesHitByFriendly 
-* Event, countGrenadesHitByEnemy 
-* Event, countGrenadesHitByFriendly 
-* Event, countPlayerDeaths 
-* Event, countPlayerKills 
-* Event, countPlayerSuicides 
-* Event, countPlayerTeamKills 
-* Event, countCuratorInterfaceOpened 
-* Event, countGearInterfaceOpened 
-* Event, countCompassInterfaceOpened 
-* Event, countWatchInterfaceOpened 
-* Event, countBinocularUsed 
-* Event, countOpticsUsed 
-* Interval, timeOnFoot 
-* Interval, timeStandNoSpeed 
-* Interval, timeCrouchNoSpeed 
-* Interval, timeProneNoSpeed 
-* Interval, timeStandLowSpeed 
-* Interval, timeCrouchLowSpeed 
-* Interval, timeProneLowSpeed 
-* Interval, timeStandMidSpeed 
-* Interval, timeCrouchMidSpeed 
-* Interval, timeProneMidSpeed 
-* Interval, timeStandHighSpeed 
-* Interval, timeCrouchHighSpeed 
-* Interval, timeProneHighSpeed 
-* Interval, timeInVehicle 
-* Interval, timeInVehicleEngineOn 
-* Interval, timeInVehicleMoving 
-* Interval, timeInVehicleFlying 
-* Interval, timeCarDriver 
-* Interval, timeCarGunner 
-* Interval, timeCarCommander
-* Interval, timeCarPassenger 
-* Interval, timeTankDriver 
-* Interval, timeTankGunner 
-* Interval, timeTankCommander 
-* Interval, timeTankPassenger 
-* Interval, timeTruckDriver 
-* Interval, timeTruckGunner 
-* Interval, timeTruckCommander 
-* Interval, timeTruckPassenger 
-* Interval, timeMotorcycleDriver 
-* Interval, timeMotorcycleGunner 
-* Interval, timeMotorcycleCommander 
-* Interval, timeMotorcyclePassenger 
-* Interval, timeHelicopterDriver 
-* Interval, timeHelicopterGunner 
-* Interval, timeHelicopterCommander 
-* Interval, timeHelicopterPassenger 
-* Interval, timePlaneDriver 
-* Interval, timePlaneGunner 
-* Interval, timePlaneCommander 
-* Interval, timePlanePassenger 
-* Interval, timeShipDriver 
-* Interval, timeShipGunner 
-* Interval, timeShipCommander 
-* Interval, timeShipPassenger 
-* Interval, timeBoatDriver 
-* Interval, timeBoatGunner 
-* Interval, timeBoatCommander 
-* Interval, timeBoatPassenger 
-* Interval, timeVehicleLightOn 
-* Interval, timeVehicleLaser 
-* Interval, timeVehicleCollisionLightOn 
-* Interval, timeVehicleRadarOn 
-* Interval, timeMapVisible 
-* Interval, timeGpsVisible 
-* Interval, timeCompassVisible 
-* Interval, timeWatchVisible 
-* Interval, timeVisionModeDay 
-* Interval, timeVisionModeNight 
-* Interval, timeVisionModeThermal 
-* Interval, timeWeaponLowered 
-* Interval, timeOnRoad 
-* Interval, timeIsBleeding 
-* Interval, timeIsBurning 
-* Interval, timeInjuredNone 
-* Interval, timeInjuredLow 
-* Interval, timeInjuredMed 
-* Interval, timeInjuredHigh 
-* Interval, timeInjuredFull 
-* Interval, timeIrLaserOn 
-* Interval, timeFlashlightOn 
-* Interval, timeMagazineFull 
-* Interval, timeMagazineFillHigh 
-* Interval, timeMagazineFillMid 
-* Interval, timeMagazineFillLow 
-* Interval, timeMagazineEmpty 
-* Interval, timeIsMedic 
-* Interval, timeIsEngineer 
-* Interval, timeIsExplosiveSpecialist 
-* Interval, timeIsUavHacker 
-* Event, countEngineToggle 
-* Event, countMagazineReloaded 
-* Event, countBreathHolded 
-* Event, countZoomUsed 
-* Event, countLeanLeft 
-* Event, countLeanRight 
-* Event, countSalute 
-* Event, countSitDown 
-* Event, countGetOver 
-* Interval, timeAddonAceActive 
-* Interval, timeAceIsBleeding 
-* Event, countAceCargoLoaded 
-* Event, countAceCargoUnloaded 
-* Event, countAceInteractMenuOpened 
-* Event, countAceUnconscious 
-* Interval, timeAddonTfarActive
-* Event, countTfarIsSpeaking 
-* Event, countTfarUsesRadio 
-* Interval, timeTfarHasLrRadio
-* Interval, timeTfarHasSwRadio
-* Interval, timeTfarIsSpeaking
-* Interval, timeTfarSpeakVolumeNormal
-* Interval, timeTfarSpeakVolumeYelling
-* Interval, timeTfarSpeakVolumeWhispering
+* timeInEvent
+* timeOnFoot
+* timeStandNoSpeed
+* timeCrouchNoSpeed
+* timeProneNoSpeed
+* timeStandLowSpeed
+* timeCrouchLowSpeed
+* timeProneLowSpeed
+* timeStandMidSpeed
+* timeCrouchMidSpeed
+* timeProneMidSpeed
+* timeStandHighSpeed
+* timeCrouchHighSpeed
+* timeProneHighSpeed
+* timeInVehicle
+* timeInVehicleEngineOn
+* timeInVehicleMoving
+* timeInVehicleFlying
+* timeCarDriver
+* timeCarGunner
+* timeCarCommander
+* timeCarPassenger
+* timeTankDriver
+* timeTankGunner
+* timeTankCommander
+* timeTankPassenger
+* timeTruckDriver
+* timeTruckGunner
+* timeTruckCommander
+* timeTruckPassenger
+* timeHelicopterDriver
+* timeHelicopterGunner
+* timeHelicopterCommander
+* timeHelicopterPassenger
+* timePlaneDriver
+* timePlaneGunner
+* timePlaneCommander
+* timePlanePassenger
+* timeShipDriver
+* timeShipGunner
+* timeShipCommander
+* timeShipPassenger
+* timeVehicleLightOn
+* timeVehicleLaser
+* timeVehicleCollisionLightOn
+* timeVehicleRadarOn
+* timeZooming
+* timeSpectatorModeOn
+* timeInventoryVisible
+* timeMapVisible
+* timeGpsVisible
+* timeCompassVisible
+* timeWatchVisible
+* timeVisionModeDay
+* timeVisionModeNight
+* timeVisionModeThermal
+* timeWeaponLowered
+* timeOnRoad
+* timeIrLaserOn
+* timeFlashlightOn
+* timeMagazineFull
+* timeMagazineFillHigh
+* timeMagazineFillMid
+* timeMagazineFillLow
+* timeMagazineEmpty
+* timeFuelEmpty
+* timeFuelFillLow
+* timeFuelFillMid
+* timeFuelFillHigh
+* timeFuelFull
+* timeIsBleeding
+* timeIsBurning
+* timeInjuredNone
+* timeInjuredLow
+* timeInjuredMed
+* timeInjuredHigh
+* timeInjuredFull
+* timeDamagedNone
+* timeDamagedLow
+* timeDamagedMed
+* timeDamagedHigh
+* timeDamagedFull
+* timeIsMedic
+* timeIsEngineer
+* timeIsExplosiveSpecialist
+* timeIsUavHacker
+* timeCurrentChannelGlobal
+* timeCurrentChannelSide
+* timeCurrentChannelCommand
+* timeCurrentChannelGroup
+* timeCurrentChannelVehicle
+* timeCurrentChannelDirect
+* timeCurrentChannelCustomRadio
+* timeFireModeSingle
+* timeFireModeBurst
+* timeFireModeFullAuto
+* timeZeroingShortRange
+* timeZeroingMidRange
+* timeZeroingLongRange
+* timeAddonAceActive
+* timeAceIsBleeding
+* timeAddonTfarActive
+* timeTfarHasLrRadio
+* timeTfarHasSwRadio
+* timeTfarIsSpeaking
+* timeTfarSpeakVolumeNormal
+* timeTfarSpeakVolumeYelling
+* timeTfarSpeakVolumeWhispering
+* countRespawn
+* countInventoryInterfaceOpened
+* countMagazineReloaded
+* countGrenadesThrown
+* countSmokeShellsThrown
+* countChemlightsThrown
+* countProjectilesFired
+* countAceInteractMenuOpened
+* countAceUnconscious
+* countTfarIsSpeaking
+* countTfarUsesRadio
+* countCuratorInterfaceOpened
+* countCompassInterfaceOpened
+* countWatchInterfaceOpened
+* countBinocularUsed
+* countOpticsUsed
+* countBreathHolded
+* countLeanLeft
+* countLeanRight
+* countSalute
+* countSitDown
+* countGetOver
+* countEngineTurnedOn
+* countEngineTurnedOff
+* countFriendlyVehiclesDestroyed
+* countEnemyVehiclesDestroyed
+* countGrenadesHitEnemyVehicle
+* countProjectilesHitEnemyVehicle
+* countGrenadesHitFriendlyVehicle
+* countProjectilesHitFriendly
+* countPlayerDeaths
+* countPlayerSuicides
+* countPlayerKills
+* countPlayerTeamKills
+* countHitsByEnemy
+* countHitsByFriendly
+* countHitsToEnemy
+* countHitsToFriendly
+* countPlayerAnimalKills
