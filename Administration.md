@@ -6,7 +6,7 @@
 1. To create an admin for PPS you first must start Arma with CBA/PPS and Arma Server with CBA/PPS/INIDBI2. 
 2. Next you must allow sending data to Server by Opening the addon options in Arma, going to the **PPS client settings** and tick **allow sending data**, see screenshot.
 
-![PPS Client Settings](https://github.com/y0014984/pps/blob/master/screenshots/compressed/pps-042-screenshot-01-x.png)
+![PPS Client Settings](https://github.com/y0014984/pps/blob/master/screenshots/compressed/pps-042-screenshot-01-x.jpg)
 
 3. Then you have to start a multiplayer game on your server and connect your client. At this point the client connects to server and the server adds an entry for that player in his db file, called pps-players.ini
 4. Now you can locate the pps.players.ini file in mod folder of inidbi, for example @INIDBI2\db\pps-players.ini
