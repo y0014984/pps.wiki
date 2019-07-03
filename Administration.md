@@ -1,6 +1,6 @@
 # Prepare INIDBI2
 1. The INIDBI2 Mod uses ini files for data storage. These files are located in a folder called **db** in the mod structure. If this folder does not exist, create it. Otherwise the mod isn't able to create the ini-files.
-2. Also use the latest version of INIDBI2. At the moment this is v2.06 (If you try to host a multiplayer game instead of using a dedicated server and use the steam workshop version of INIDBI2, there could be a problem with BattlEye. BattlEye perhaps blocks the dll files in the mod. In this case you better use a dedicated server or disable BattlEye in arma 3 launcher as long as the developer hasn'T fixed the problem.
+2. Also use the latest version of INIDBI2. At the moment this is v2.06 (If you try to host a multiplayer game instead of using a dedicated server and use the steam workshop version of INIDBI2, there could be a problem with BattlEye. BattlEye perhaps blocks the dll files in the mod. In this case you better use a dedicated server or disable BattlEye in arma 3 launcher as long as the developer hasn't fixed the problem.
 
 # Create Admin manually
 1. To create an admin for PPS you first must start Arma with CBA/PPS and Arma Server with CBA/PPS/INIDBI2. 
